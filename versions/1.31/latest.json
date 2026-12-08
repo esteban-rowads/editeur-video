@@ -1,0 +1,16 @@
+{
+ "version": "1.31",
+ "bin": "central/1.31/24f76989b90c0351.bin",
+ "at": "2026-12-08T10:50:39+0100",
+ "js": [
+  "https://cdn.jsdelivr.net/gh/esteban-rowads/editeur-video@v1.31/versions/1.31/app.js.bin",
+  "https://raw.githubusercontent.com/esteban-rowads/editeur-video/v1.31/versions/1.31/app.js.bin"
+ ],
+ "css": [
+  "https://cdn.jsdelivr.net/gh/esteban-rowads/editeur-video@v1.31/versions/1.31/app.css.bin",
+  "https://raw.githubusercontent.com/esteban-rowads/editeur-video/v1.31/versions/1.31/app.css.bin"
+ ],
+ "jsSha256": "e8c12782a4d22aeb9a18570e016cc3795459a8db998bd1f1b5f7c0603c942c88",
+ "cssSha256": "63fa514168e6bf6b12823e1dc09774ccda6d607c19141132f6cadb7b54005c60",
+ "off": false
+}
