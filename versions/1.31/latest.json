@@ -1,17 +1,17 @@
 {
  "version": "1.31",
- "bin": "central/1.31/d147fe9f26cf6c48.bin",
- "at": "2026-12-08T10:55:27+0100",
- "commit": "64ad39f1ec103fefbc1056e5fc7c9fa974e909af",
+ "bin": "central/1.31/b19dd8739203ea20.bin",
+ "at": "2026-12-08T11:00:44+0100",
+ "commit": "7907a6497eaa5b0dcdfab18591a610a560ab5107",
  "js": [
-  "https://cdn.jsdelivr.net/gh/esteban-rowads/editeur-video@64ad39f1ec103fefbc1056e5fc7c9fa974e909af/versions/1.31/d147fe9f26cf6c48.js.bin",
-  "https://raw.githubusercontent.com/esteban-rowads/editeur-video/64ad39f1ec103fefbc1056e5fc7c9fa974e909af/versions/1.31/d147fe9f26cf6c48.js.bin"
+  "https://cdn.jsdelivr.net/gh/esteban-rowads/editeur-video@7907a6497eaa5b0dcdfab18591a610a560ab5107/versions/1.31/b19dd8739203ea20.js.bin",
+  "https://raw.githubusercontent.com/esteban-rowads/editeur-video/7907a6497eaa5b0dcdfab18591a610a560ab5107/versions/1.31/b19dd8739203ea20.js.bin"
  ],
  "css": [
-  "https://cdn.jsdelivr.net/gh/esteban-rowads/editeur-video@64ad39f1ec103fefbc1056e5fc7c9fa974e909af/versions/1.31/d147fe9f26cf6c48.css.bin",
-  "https://raw.githubusercontent.com/esteban-rowads/editeur-video/64ad39f1ec103fefbc1056e5fc7c9fa974e909af/versions/1.31/d147fe9f26cf6c48.css.bin"
+  "https://cdn.jsdelivr.net/gh/esteban-rowads/editeur-video@7907a6497eaa5b0dcdfab18591a610a560ab5107/versions/1.31/b19dd8739203ea20.css.bin",
+  "https://raw.githubusercontent.com/esteban-rowads/editeur-video/7907a6497eaa5b0dcdfab18591a610a560ab5107/versions/1.31/b19dd8739203ea20.css.bin"
  ],
- "jsSha256": "ab83c60899895868dbccd6f6f160601ba142848390636843daf3ad3977fef086",
- "cssSha256": "63fa514168e6bf6b12823e1dc09774ccda6d607c19141132f6cadb7b54005c60",
+ "jsSha256": "4f9fa4a87ec6982de9d77f78fce70cd662957067e19caaa029478c3aee014929",
+ "cssSha256": "672d18e212557c87c1e4b40f195801fa19b2ac89371838c6e305906575ea2419",
  "off": false
 }
